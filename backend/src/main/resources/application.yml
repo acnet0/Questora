@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: questora-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/questora
+    username: questora
+    password: questora
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - health
+          - info
